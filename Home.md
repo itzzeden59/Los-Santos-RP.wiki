@@ -1,1 +1,1 @@
-Welcome to the Los-Santos-RP wiki!
+Bienvenue sur la page github de Los-Santos-RP !
